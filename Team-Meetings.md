@@ -1,4 +1,5 @@
-### Project Kickoff Meeting Minutes
+### First Meeting
+## Project Kickoff Meeting Minutes
 Date: Tuesday, 28 January, 2025
 
 Time: 5:00 pm during lab hours
