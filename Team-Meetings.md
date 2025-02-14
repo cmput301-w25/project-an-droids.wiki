@@ -124,5 +124,5 @@ No tasks were allocated. Each member had done their part successfully and we wer
 ### Tasks Remaining
 * The Github wiki was left to be updated.
 
-# Conclusion
+## Conclusion
 Team was happy with the progress that has been made :)
