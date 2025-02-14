@@ -80,17 +80,9 @@ Group was split into 2 teams to maximize work
 * Focused on UI/UX Design (Front-End)  
   
 **Group 2**: Divit, Vaibhav, and Gurkaranvir
-* Focused on GitHub Issues and Milestones (Backend)
+* Focused on GitHub Issues, Milestones (Backend) and CRC cards.
 
-## Accomplishments
-**Group 1**:
-* Familiarized ourselves with Figma
-* Went through all the user stories to determine what pages and controls are needed
-* Made a rough mockup of our main page  
 
-_Next Steps:_ Divide the pages equally among us and finish the UI/UX mockup
-
-**Group 2**:
 
 # Third Meeting
 MEETING MINUTES : 
