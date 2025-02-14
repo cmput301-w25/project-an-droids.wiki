@@ -112,3 +112,17 @@ Attendees:
 
 ## Purpose
 The purpose of the meeting was to finalize everything for the project part 2 submission and check up on each others's progress.
+
+## Tasks Allocation
+No tasks were allocated. Each member had done their part successfully and we were 90% done with the project part 2 submission.
+
+### Tasks Completed
+* The UI Mockups and Storyboard sequence was complete.
+* The backlog page was ready.
+* The CRC cards had been made.
+
+### Tasks Remaining
+* The Github wiki was left to be updated.
+
+# Conclusion
+Team was happy with the progress that has been made :)
