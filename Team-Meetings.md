@@ -107,5 +107,5 @@ Attendees
 •	Songrao Fang
 •	Teaching Assistant (TA)
 
-## Purpose :
+## Purpose:
 The purpose of the meeting was to finalize everything for the project part 2 submission and check up on each others's progress.
