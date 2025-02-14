@@ -71,7 +71,7 @@ Attendees:
 * Teaching Assistant (TA)
 
 ## Purpose
-The primary objectives of the meeting were to allocate tasks for Project Part 2 and meet with our TA.
+The primary objectives of the meeting were to allocate tasks for Project Part 2.
 
 ## Task Allocation
 Group was split into 2 teams to maximize work  
@@ -88,9 +88,12 @@ Group was split into 2 teams to maximize work
 * Building initial CRC (Class-Responsibility-Collaborator) cards for key classes.
 * Updating the GitHub Wiki with new information and meeting notes.
 
+## Conclusion
+We decided to complete our tasks by the next meeting and keep a check on each other's progress.
+
 # Third Meeting
 
-Date: February 4, 2025, and February 11, 2025
+Date: Tuesday, February 11, 2025
 
 Time: 5:00 pm – 8:00 pm
 
