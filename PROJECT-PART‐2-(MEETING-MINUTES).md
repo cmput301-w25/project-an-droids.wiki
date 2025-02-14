@@ -62,16 +62,20 @@ Team A (Mekha, Songrao, and Jimi) presented a draft of the core user interface u
 _Backlog_
 * 	Finalize user stories with acceptance criteria.
 * 	Break down any large, complex stories into smaller tasks if necessary.
-* 	Assign the appropriate GitHub Milestones (Part 3 vs. Part 4/Final).
+* 	Assign the appropriate GitHub Milestones (Part 3 vs. Part 4/Final).  
+  
 _UI Mockups_
 * 	Incorporate feedback from the TA regarding simplicity and clarity.
-* 	Ensure each interactive element in the mockups clearly corresponds to one or more user stories.
+* 	Ensure each interactive element in the mockups clearly corresponds to one or more user stories.  
+  
 _CRC Cards_
 * 	Post an initial set of CRC cards on the Wiki, detailing the responsibilities and collaborators of each core class.
-* 	Revisit and refine them after finalizing the UI flow.
+* 	Revisit and refine them after finalizing the UI flow.  
+  
 _Milestone Planning_
 * 	Mark at least 40% of the backlog for completion by Part 3.
-* 	Plan to show a working prototype of key features (e.g., mood recording, mood history) by that checkpoint.
+* 	Plan to show a working prototype of key features (e.g., mood recording, mood history) by that checkpoint.  
+  
 _Documentation & Wiki Updates_
 * 	Team B (Vaibhav, Divit, Gurkaranvir) will keep the GitHub Wiki up to date.
 * 	Consolidate these meeting minutes, the backlog, and the CRC information in one central location.
