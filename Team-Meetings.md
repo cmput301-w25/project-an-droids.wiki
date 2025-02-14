@@ -1,4 +1,4 @@
-### First Meeting
+# First Meeting
 ## Project Kickoff Meeting Minutes
 Date: Tuesday, 28 January, 2025
 
