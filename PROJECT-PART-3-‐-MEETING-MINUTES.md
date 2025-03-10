@@ -4,6 +4,7 @@ Time: 5:00 pm – 8:00 pm
 Location: NRE 2-001
 Topic: Project Part 3
 Attendees
+
 •	Vaibhav Jain
 •	Divit Batra
 •	Jimi Lin
