@@ -3,7 +3,8 @@ Date: February 25, 2025, and March 4, 2025
 Time: 5:00 pm – 8:00 pm
 Location: NRE 2-001
 Topic: Project Part 3
-Attendees
+
+Attendees:
 
 •	Vaibhav Jain
 
@@ -65,7 +66,7 @@ To ensure the app functions as expected, several test cases were implemented.
 •	Divit Batra conducted UI testing to ensure smooth navigation and interactions.
 
 
-Object-Oriented Design & UML Diagrams
+Object-Oriented Design & UML Diagrams:
 
 Songrao Fang initially uploaded a UML diagram covering the Mood Class.
 
@@ -74,6 +75,8 @@ Songrao Fang initially uploaded a UML diagram covering the Mood Class.
 •	Jimi Lin and Divit Batra updated the UML diagrams to include changes in mood state handling.
 
 •	The team ensured that all key attributes and methods were properly defined.
+
+
 
 PRODUCT BACKLOG & SPRINT PLANNING:
 
@@ -86,6 +89,7 @@ At the start of the sprint, tasks were assigned based on team members' strengths
 •	Jimi Lin and Songrao Fang worked on adding more interactive elements to the UI.
 
 •	Gurkaranvir Kaur handled event interactions, ensuring that mood events triggered the appropriate responses.
+
 
 
 USER INTERFACE MOCKUPS & STORYBOARD SEQUENCES
@@ -118,7 +122,7 @@ DEMONSTRATION PREPARATION:
 •	Vaibhav Jain and Divit Batra performed a final review of Firestore integration to ensure smooth data storage and retrieval.
 
 
-Conclusion:
+CONCLUSION:
 
 By the end of the two meetings, the team had successfully completed key parts of the project, including:
 
