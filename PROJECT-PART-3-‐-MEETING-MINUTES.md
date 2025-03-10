@@ -17,6 +17,7 @@ Attendees
 The main goal of this part of the project is to build a working version of our mobile app with about half of the required features. We're focusing on making the UI interactive, connecting it to Firestore for data storage, and improving the overall design. We also need to write test cases to make sure everything works as expected and follow scrum practices like sprint planning and regular code reviews.
 
 
+
 TASK ALLOCATION:
 
 
