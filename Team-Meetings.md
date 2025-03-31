@@ -216,7 +216,7 @@ This meeting focused on finalizing all development tasks, integrating TA feedbac
 - **Vaibhav Jain**  
   - **Responsibilities:**  
     - Led the UI updates and implemented all final test cases.  
-    - Ensured that UI elements reflect the required emoticons, colors, and overall design as per the user stories (e.g., US 01.01.01 – US 07.01.01).  
+    - Ensured that UI elements reflect the required emoticons, colors, and overall design as per the user stories 
   - **Status:** Completed
 
 - **Divit Batra**  
